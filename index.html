@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">YourName</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav" id="mainNav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+        <a class="cta" href="auth.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <h1>Hi, I'm <span class="accent">Your Name</span></h1>
+          <p class="lead">Full Stack Developer • PHP & MySQL • Responsive Web Apps</p>
+          <p>
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn ghost" href="#contact">Contact</a>
+          </p>
+        </div>
+        <div class="hero-card">
+          <img src="https://via.placeholder.com/360x220?text=Screenshot" alt="project screenshot"/>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container section card">
+      <h2>About Me</h2>
+      <p>
+        I'm a motivated web developer learning full-stack development with PHP and MySQL.
+        I build responsive websites, authentication systems, and CRUD apps. This portfolio
+        showcases sample projects for my ApexPlanet internship.
+      </p>
+    </section>
+
+    <section id="projects" class="container section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="project-card card">
+          <img src="https://via.placeholder.com/400x200?text=Bookstore" alt="Bookstore"/>
+          <h3>Online Bookstore</h3>
+          <p>PHP + MySQL, authentication, cart (mock), admin panel and CRUD for books.</p>
+          <p><a class="btn small" href="#">View Repo</a></p>
+        </article>
+
+        <article class="project-card card">
+          <img src="https://via.placeholder.com/400x200?text=Food+Order" alt="Food App"/>
+          <h3>Food Ordering</h3>
+          <p>Menu management, place orders, admin dashboard and status tracking (mock).</p>
+          <p><a class="btn small" href="#">View Repo</a></p>
+        </article>
+
+        <article class="project-card card">
+          <img src="https://via.placeholder.com/400x200?text=Portfolio" alt="Portfolio"/>
+          <h3>Personal Portfolio</h3>
+          <p>Responsive portfolio deployed to GitHub Pages. 10+ commits and demo video.</p>
+          <p><a class="btn small" href="#">View Demo</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container section card">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5 & CSS3</li>
+        <li>JavaScript (vanilla)</li>
+        <li>PHP & MySQL</li>
+        <li>Bootstrap / Responsive Design</li>
+        <li>Git & GitHub</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="container section card">
+      <h2>Contact</h2>
+      <form id="contactForm" class="form">
+        <div class="form-row">
+          <input type="text" id="contactName" name="name" placeholder="Your name" required />
+          <input type="email" id="contactEmail" name="email" placeholder="Your email" required />
+        </div>
+        <textarea id="contactMessage" name="message" rows="5" placeholder="Message" required></textarea>
+        <div class="form-row">
+          <button type="submit" class="btn">Send Message</button>
+          <span id="contactMsg" class="muted"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name — Built with ❤️ for ApexPlanet internship</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
